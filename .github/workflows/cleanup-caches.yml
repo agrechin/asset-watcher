@@ -10,4 +10,4 @@ jobs:
   cleanup-caches:
     permissions:
       actions: write
-    uses: agrechin/github-actions/.github/workflows/cleanup-caches.yml@main
+    uses: agrechin/github-actions/.github/workflows/cleanup-caches.yml@5cdaeacbc0380074d166b3486c3e9e24a05275d5 # v1.2.0
