@@ -69,7 +69,7 @@ brews:
     url_template: "https://github.com/agrechin/asset-watcher/releases/download/{{ .Tag }}/{{ .ArtifactName }}"
 
     commit_author:
-      name: Andrey Grechin
+      name: Andrei Grechin
       email: 36399892+agrechin@users.noreply.github.com
     commit_msg_template: "Brew formula update for {{ .ProjectName }} version {{ .Tag }}"
     directory: Formula
