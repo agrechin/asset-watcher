@@ -2,7 +2,7 @@
 
 A command-line utility to fetch a list of IP addresses across a Google Cloud organization through Google Asset API.
 
-[![license](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/andreygrechin/asset-watcher/blob/main/LICENSE)
+[![license](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/agrechin/asset-watcher/blob/main/LICENSE)
 
 ## Features
 
@@ -15,7 +15,7 @@ A command-line utility to fetch a list of IP addresses across a Google Cloud org
 ### go install
 
 ```shell
-go install github.com/andreygrechin/asset-watcher@latest
+go install github.com/agrechin/asset-watcher@latest
 ```
 
 ### Homebrew tap
@@ -23,7 +23,7 @@ go install github.com/andreygrechin/asset-watcher@latest
 You may also install the latest version of `asset-watcher` using the Homebrew tap:
 
 ```shell
-brew install andreygrechin/tap/asset-watcher
+brew install agrechin/tap/asset-watcher
 
 # to update, run
 brew update
@@ -32,7 +32,7 @@ brew upgrade asset-watcher
 
 ### Manually
 
-Download the pre-compiled binaries from [the releases page](https://github.com/andreygrechin/asset-watcher/releases/) and copy them to a desired location.
+Download the pre-compiled binaries from [the releases page](https://github.com/agrechin/asset-watcher/releases/) and copy them to a desired location.
 
 ## Required permissions
 

@@ -12,4 +12,4 @@ jobs:
     permissions:
       issues: write
       pull-requests: write
-    uses: andreygrechin/github-actions/.github/workflows/assign-author.yml@main
+    uses: agrechin/github-actions/.github/workflows/assign-author.yml@main

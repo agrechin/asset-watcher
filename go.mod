@@ -1,4 +1,4 @@
-module github.com/andreygrechin/asset-watcher
+module github.com/agrechin/asset-watcher
 
 go 1.27.4
 
